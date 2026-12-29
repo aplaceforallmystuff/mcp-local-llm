@@ -13,7 +13,7 @@ Claude Code sits at the top as the orchestrator. It calls mcp-local-llm tools vi
 ## Requirements
 
 - [Ollama](https://ollama.com/) installed and running
-- Node.js 18+
+- Node.js 22.12.0 or later
 - Claude Code (or any MCP-compatible client)
 
 ## Setup
